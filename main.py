@@ -1,3 +1,5 @@
+# This is a comment line
+# Second comment line
 import json,os,sys,urllib.request as U
 E=os.environ["MAKEFUN_ENV_URL"]
 F="abcdefgh"
